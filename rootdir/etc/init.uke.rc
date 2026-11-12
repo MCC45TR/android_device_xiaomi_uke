@@ -22,6 +22,8 @@ on post-fs-data
     chown system system /dev/cpu_dma_latency
     chmod 0664 /dev/cpu_dma_latency
 
+    mkdir /data/vendor/bsplog 0770 system system
+
 on property:sys.boot_completed=1
     # Enable PowerHAL hint processing
     setprop vendor.powerhal.init 1
