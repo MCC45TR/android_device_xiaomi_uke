@@ -119,8 +119,10 @@ TARGET_KERNEL_CONFIG := \
 TARGET_KERNEL_CONFIG_EXT := \
     $(DEVICE_PATH)/configs/kernel/uke_GKI.config \
     $(DEVICE_PATH)/configs/kernel/uke_consolidate.config \
-    $(DEVICE_PATH)/configs/kernel/uke_recovered.config
+    $(DEVICE_PATH)/configs/kernel/uke_recovered.config \
+    $(DEVICE_PATH)/configs/kernel/uke_perf.config
 TARGET_KERNEL_CLANG_COMPILE := true
+KERNEL_LTO := thin
 TARGET_KERNEL_ADDITIONAL_FLAGS := LLVM=1 LLVM_IAS=1
 
 TARGET_NEEDS_DTBOIMAGE := true
