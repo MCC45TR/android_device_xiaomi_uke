@@ -372,8 +372,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/qcom/opensource/usb/etc
 
 # Stylus
-PRODUCT_PACKAGES += \
-    XiaomiStylus
+$(call inherit-product, packages/apps/XiaomiStylus/stylus.mk)
 
 # Thermal
 PRODUCT_PACKAGES += \
