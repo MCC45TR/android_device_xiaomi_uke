@@ -45,3 +45,5 @@ remote_provisioning.hostname=remoteprovisioning.googleapis.com
 
 # Surfaceflinger
 persist.sys.sf_charge_anim_supported=true
+
+import /product/etc/${ro.boot.product.hardware.sku}_fingerprint.prop
