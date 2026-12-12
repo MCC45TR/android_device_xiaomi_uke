@@ -206,3 +206,4 @@ charger_partition.ko
 fm_ntag_i2c.ko
 perf_helper.ko
 powersave.ko
+xiaomi_hall.ko
