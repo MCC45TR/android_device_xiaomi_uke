@@ -10,7 +10,8 @@
         maxNode="/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq"
         availablePath="/sys/devices/system/cpu/cpufreq/policy0/scaling_available_frequencies"
         governorNode="/sys/devices/system/cpu/cpufreq/policy0/scaling_governor"
-        governorAvailablePath="/sys/devices/system/cpu/cpufreq/policy0/scaling_available_governors" />
+        governorAvailablePath="/sys/devices/system/cpu/cpufreq/policy0/scaling_available_governors"
+        defaultGovernor="walt" />
 
     <cpu
         id="mid"
@@ -22,7 +23,8 @@
         maxNode="/sys/devices/system/cpu/cpufreq/policy3/scaling_max_freq"
         availablePath="/sys/devices/system/cpu/cpufreq/policy3/scaling_available_frequencies"
         governorNode="/sys/devices/system/cpu/cpufreq/policy3/scaling_governor"
-        governorAvailablePath="/sys/devices/system/cpu/cpufreq/policy3/scaling_available_governors" />
+        governorAvailablePath="/sys/devices/system/cpu/cpufreq/policy3/scaling_available_governors"
+        defaultGovernor="walt" />
 
     <cpu
         id="prime"
@@ -34,7 +36,8 @@
         maxNode="/sys/devices/system/cpu/cpufreq/policy7/scaling_max_freq"
         availablePath="/sys/devices/system/cpu/cpufreq/policy7/scaling_available_frequencies"
         governorNode="/sys/devices/system/cpu/cpufreq/policy7/scaling_governor"
-        governorAvailablePath="/sys/devices/system/cpu/cpufreq/policy7/scaling_available_governors" />
+        governorAvailablePath="/sys/devices/system/cpu/cpufreq/policy7/scaling_available_governors"
+        defaultGovernor="walt" />
 
     <gpu
         node="/sys/class/kgsl/kgsl-3d0/devfreq"
