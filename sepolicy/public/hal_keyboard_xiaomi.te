@@ -1,0 +1,4 @@
+type nanoapp_aidl, domain;
+type hal_keyboardnanoapp_service, hal_service_type, protected_service, service_manager_type;
+type midevauth_app, domain;
+type vendor_sysfs_pogo_keyboard, sysfs_type, fs_type;

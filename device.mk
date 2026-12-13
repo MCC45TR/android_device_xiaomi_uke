@@ -257,7 +257,8 @@ PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/idc/NVTCapacitivePenM80p-merged.idc:$(TARGET_COPY_OUT_ODM)/usr/idc/NVTCapacitivePenM80p-merged.idc \
     $(DEVICE_PATH)/configs/idc/NVTCapacitivePenP81c.idc:$(TARGET_COPY_OUT_ODM)/usr/idc/NVTCapacitivePenP81c.idc \
     $(DEVICE_PATH)/configs/idc/NVTCapacitivePenP81c-merged.idc:$(TARGET_COPY_OUT_ODM)/usr/idc/NVTCapacitivePenP81c-merged.idc \
-    $(DEVICE_PATH)/configs/idc/Vendor_15d9_Product_00a3.idc:$(TARGET_COPY_OUT_ODM)/usr/idc/Vendor_15d9_Product_00a3.idc
+    $(DEVICE_PATH)/configs/idc/Vendor_15d9_Product_00a3.idc:$(TARGET_COPY_OUT_ODM)/usr/idc/Vendor_15d9_Product_00a3.idc \
+    $(DEVICE_PATH)/configs/keylayout/Vendor_15d9_Product_00a3.kl:$(TARGET_COPY_OUT_ODM)/usr/keylayout/Vendor_15d9_Product_00a3.kl
 
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/configs/ax_kernel_manager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/ax_kernel_manager.xml

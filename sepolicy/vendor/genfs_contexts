@@ -6,6 +6,7 @@ genfscon sysfs /module/camera/parameters/cam_cci_io_protect    u:object_r:vendor
 genfscon sysfs /module/camera/parameters/ife_mqs_node1         u:object_r:vendor_sysfs_camera:s0
 
 # Keyboard
+genfscon sysfs /devices/0006:15D9:00A3    u:object_r:vendor_sysfs_pogo_keyboard:s0
 genfscon sysfs /devices/virtual/keyboard/keypad/keyboard_status_param    u:object_r:sysfs_keyboard_status:s0
 
 # Perf

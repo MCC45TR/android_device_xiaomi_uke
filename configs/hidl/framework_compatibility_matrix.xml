@@ -158,4 +158,18 @@
             <instance>default</instance>
         </interface>
     </hal>
+    <hal format="aidl" optional="true">
+        <name>vendor.xiaomi.hardware.aidl.midevauth</name>
+        <interface>
+            <name>IMidevauthService</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+    <hal format="aidl" optional="true">
+        <name>vendor.xiaomi.hardware.keyboardnanoapp_aidl</name>
+        <interface>
+            <name>IKeyboardNanoapp_aidl</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
 </compatibility-matrix>

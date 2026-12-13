@@ -1,0 +1,10 @@
+type nanoapp_aidl_exec, exec_type, file_type, vendor_file_type;
+type nano_device, dev_type;
+
+init_daemon_domain(nanoapp_aidl)
+binder_use(nanoapp_aidl)
+binder_call(nanoapp_aidl, system_server)
+add_service(nanoapp_aidl, hal_keyboardnanoapp_service)
+
+allow nanoapp_aidl vndbinder_device:chr_file rw_file_perms;
+allow nanoapp_aidl nano_device:chr_file rw_file_perms;

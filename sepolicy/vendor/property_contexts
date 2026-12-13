@@ -18,3 +18,6 @@ ro.vendor.touchfeature.type            u:object_r:vendor_touchfeature_prop:s0
 persist.vendor.touchfeature.           u:object_r:vendor_touchfeature_prop:s0
 ro.vendor.touch.touchscheduler.enable  u:object_r:vendor_touchfeature_prop:s0
 ro.vendor.touch.touchflinger.enable    u:object_r:vendor_touchfeature_prop:s0
+
+persist.vendor.sys.devauth           u:object_r:vendor_devauth_status_prop:s0
+vendor.devauth.keyboard_connected    u:object_r:vendor_devauth_connected_prop:s0 exact bool

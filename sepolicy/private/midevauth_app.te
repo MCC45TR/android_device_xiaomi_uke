@@ -1,0 +1,6 @@
+typeattribute midevauth_app coredomain;
+app_domain(midevauth_app)
+net_domain(midevauth_app)
+
+allow midevauth_app activity_service:service_manager find;
+allow midevauth_app app_api_service:service_manager find;

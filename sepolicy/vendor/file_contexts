@@ -84,3 +84,7 @@
 
 # Init scripts
 /(odm|vendor/odm)/bin/init\.mi\.serial\.sh                   u:object_r:vendor_qti_init_shell_exec:s0
+
+/dev/nanodev0                                                                             u:object_r:nano_device:s0
+/(odm|vendor/odm)/bin/hw/vendor\.xiaomi\.hardware\.keyboardnanoapp_aidl-service          u:object_r:nanoapp_aidl_exec:s0
+/(odm|vendor/odm)/bin/midevauthd                                                          u:object_r:hal_midevauth_default_exec:s0

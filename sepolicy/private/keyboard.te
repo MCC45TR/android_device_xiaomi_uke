@@ -1,0 +1,12 @@
+allow stylus_app hal_keyboardnanoapp_service:service_manager find;
+binder_call(stylus_app, nanoapp_aidl)
+binder_call(nanoapp_aidl, stylus_app)
+binder_call(stylus_app, midevauth_app)
+
+allow stylus_app sysfs_leds:dir r_dir_perms;
+allow stylus_app sysfs_leds:lnk_file read;
+r_dir_file(stylus_app, vendor_sysfs_pogo_keyboard)
+allow stylus_app vendor_sysfs_pogo_keyboard:lnk_file read;
+
+r_dir_file(system_server, vendor_sysfs_pogo_keyboard)
+allow system_server vendor_sysfs_pogo_keyboard:lnk_file read;
