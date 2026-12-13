@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<display-settings>
+    <config identifier="0" />
+    <display
+        name="Built-in Screen"
+        ignoreOrientationRequest="false" />
+</display-settings>
