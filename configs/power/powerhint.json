@@ -16,9 +16,10 @@
       "Path": "/sys/kernel/msm_performance/parameters/cpu_min_freq",
       "Values": [
         "0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:0",
-        "0:1344000 1:1344000 2:1344000 3:1286400 4:1286400 5:1286400 6:1286400 7:1651200",
+        "0:1900800 1:1900800 2:1900800 3:2611200 4:2611200 5:2611200 6:2611200 7:2803200",
         "0:1593600 1:1593600 2:1593600 3:1286400 4:1286400 5:1286400 6:1286400 7:2150400",
-        "0:1843200 1:1843200 2:1843200 3:1286400 4:1286400 5:1286400 6:1286400 7:1651200",
+        "0:1593600 1:1593600 2:1593600 3:2073600 4:2073600 5:2073600 6:2073600 7:1900800",
+        "0:1344000 1:1344000 2:1344000 3:1286400 4:1286400 5:1286400 6:1286400 7:1651200",
         "0:0 1:0 2:0 3:940800 4:940800 5:940800 6:940800 7:960000"
       ],
       "DefaultIndex": 0,
@@ -59,7 +60,6 @@
       "Name": "sysDevicesSystemCpuCpu3CoreCtlMinCpus",
       "Path": "/sys/devices/system/cpu/cpu3/core_ctl/min_cpus",
       "Values": [
-        "1",
         "3"
       ],
       "DefaultIndex": 0,
@@ -86,13 +86,23 @@
       "ResetOnInit": true
     },
     {
-      "Name": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccMaxFreq",
-      "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/max_freq",
+      "Name": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccMinFreq",
+      "Path": "/sys/devices/system/cpu/bus_dcvs/LLCC/240b7400.qcom,bwmon-llcc/min_freq",
       "Values": [
-        "1066000",
-        "933000"
+        "933000",
+        "300000"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "sysDevicesSystemCpuBusDcvsL3MemlatL3PrimeMinFreq",
+      "Path": "/sys/devices/system/cpu/bus_dcvs/L3/soc:qcom,memlat:l3:prime/min_freq",
+      "Values": [
+        "1344000",
+        "0"
+      ],
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -239,7 +249,7 @@
       "Name": "procSysWaltSchedUpmigrate",
       "Path": "/proc/sys/walt/sched_upmigrate",
       "Values": [
-        "95 95",
+        "71 95",
         "50 85"
       ],
       "DefaultIndex": 0,
@@ -281,7 +291,7 @@
         "0",
         "595200"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -337,11 +347,12 @@
       "Name": "GPUMinFreq",
       "Path": "/sys/class/kgsl/kgsl-3d0/devfreq/min_freq",
       "Values": [
+        "736000000",
         "633000000",
         "500000000",
         "255000000"
       ],
-      "DefaultIndex": 2,
+      "DefaultIndex": 3,
       "ResetOnInit": true
     },
     {
@@ -364,7 +375,7 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "sysKernelMsmPerformanceParametersCpuMinFreq",
-      "Value": "0:1843200 1:1843200 2:1843200 3:1286400 4:1286400 5:1286400 6:1286400 7:1651200",
+      "Value": "0:1593600 1:1593600 2:1593600 3:2073600 4:2073600 5:2073600 6:2073600 7:1900800",
       "Duration": 0
     },
     {
@@ -404,12 +415,6 @@
       "Duration": 0
     },
     {
-      "PowerHint": "INTERACTION",
-      "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccMaxFreq",
-      "Value": "933000",
-      "Duration": 0
-    },
-    {
       "PowerHint": "LAUNCH",
       "Node": "procSysWaltSchedBoost",
       "Value": "1",
@@ -424,8 +429,224 @@
     {
       "PowerHint": "LAUNCH",
       "Node": "sysKernelMsmPerformanceParametersCpuMinFreq",
-      "Value": "0:1344000 1:1344000 2:1344000 3:1286400 4:1286400 5:1286400 6:1286400 7:1651200",
+      "Value": "0:1900800 1:1900800 2:1900800 3:2611200 4:2611200 5:2611200 6:2611200 7:2803200",
       "Duration": 2000
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccMinFreq",
+      "Value": "933000",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "sysDevicesSystemCpuBusDcvsL3MemlatL3PrimeMinFreq",
+      "Value": "1344000",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "APP_START",
+      "Node": "procSysWaltSchedBoost",
+      "Value": "1",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "APP_START",
+      "Node": "sysKernelMsmPerformanceParametersCpuMaxFreq",
+      "Value": "0:1900800 1:1900800 2:1900800 3:2611200 4:2611200 5:2611200 6:2611200 7:2803200",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "APP_START",
+      "Node": "sysKernelMsmPerformanceParametersCpuMinFreq",
+      "Value": "0:1900800 1:1900800 2:1900800 3:2611200 4:2611200 5:2611200 6:2611200 7:2803200",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "APP_START",
+      "Node": "sysDevicesSystemCpuBusDcvsLlcc240b7400QcomBwmonLlccMinFreq",
+      "Value": "933000",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "APP_START",
+      "Node": "sysDevicesSystemCpuBusDcvsL3MemlatL3PrimeMinFreq",
+      "Value": "1344000",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "APP_START",
+      "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
+      "Value": "681000",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "APP_START",
+      "Node": "GPUMinFreq",
+      "Value": "736000000",
+      "Duration": 2000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
+      "Value": "681000",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "sysKernelMsmPerformanceParametersCpuMinFreq",
+      "Value": "0:1593600 1:1593600 2:1593600 3:2073600 4:2073600 5:2073600 6:2073600 7:1900800",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "procSysWaltSchedBoost",
+      "Value": "2",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "procSysWaltSchedBusyHysteresisEnableCpus",
+      "Value": "248",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "procSysWaltSchedBusyHystNs",
+      "Value": "39",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "sysDevicesSystemCpuCpu3CoreCtlMinCpus",
+      "Value": "3",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "procSysWaltSchedMinTaskUtilForColocation",
+      "Value": "0",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "procSysWaltSchedMinTaskUtilForBoost",
+      "Value": "0",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "UI_ANIMATION",
+      "Node": "GPUMinFreq",
+      "Value": "736000000",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
+      "Value": "681000",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "sysKernelMsmPerformanceParametersCpuMinFreq",
+      "Value": "0:1593600 1:1593600 2:1593600 3:2073600 4:2073600 5:2073600 6:2073600 7:1900800",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "procSysWaltSchedBoost",
+      "Value": "2",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "procSysWaltSchedBusyHysteresisEnableCpus",
+      "Value": "248",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "procSysWaltSchedBusyHystNs",
+      "Value": "39",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "sysDevicesSystemCpuCpu3CoreCtlMinCpus",
+      "Value": "3",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "procSysWaltSchedMinTaskUtilForColocation",
+      "Value": "0",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "procSysWaltSchedMinTaskUtilForBoost",
+      "Value": "0",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "SYSTEM_UI",
+      "Node": "GPUMinFreq",
+      "Value": "500000000",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "sysDevicesSystemCpuBusDcvsDdr24091000QcomBwmonDdrMinFreq",
+      "Value": "681000",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "sysKernelMsmPerformanceParametersCpuMinFreq",
+      "Value": "0:1593600 1:1593600 2:1593600 3:2073600 4:2073600 5:2073600 6:2073600 7:1900800",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "procSysWaltSchedBoost",
+      "Value": "2",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "procSysWaltSchedBusyHysteresisEnableCpus",
+      "Value": "248",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "procSysWaltSchedBusyHystNs",
+      "Value": "39",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "sysDevicesSystemCpuCpu3CoreCtlMinCpus",
+      "Value": "3",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "procSysWaltSchedMinTaskUtilForColocation",
+      "Value": "0",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "procSysWaltSchedMinTaskUtilForBoost",
+      "Value": "0",
+      "Duration": 3000
+    },
+    {
+      "PowerHint": "FLING",
+      "Node": "GPUMinFreq",
+      "Value": "633000000",
+      "Duration": 3000
     },
     {
       "PowerHint": "GAME",
