@@ -9,6 +9,7 @@ hal_attribute_service(hal_midevauth, hal_midevauth_service)
 binder_use(hal_midevauth_default)
 
 hal_client_domain(midevauth_app, hal_midevauth)
+hal_client_domain(stylus_app, hal_midevauth)
 binder_call(hal_midevauth_client, hal_midevauth_server)
 
 allow hal_midevauth_default tee_device:chr_file rw_file_perms;
@@ -21,3 +22,4 @@ get_prop(hal_midevauth_default, vendor_system_prop)
 set_prop(hal_midevauth_default, vendor_devauth_status_prop)
 
 set_prop(midevauth_app, vendor_devauth_connected_prop)
+set_prop(stylus_app, vendor_devauth_connected_prop)

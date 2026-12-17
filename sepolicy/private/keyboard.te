@@ -1,7 +1,6 @@
 allow stylus_app hal_keyboardnanoapp_service:service_manager find;
 binder_call(stylus_app, nanoapp_aidl)
 binder_call(nanoapp_aidl, stylus_app)
-binder_call(stylus_app, midevauth_app)
 
 allow stylus_app sysfs_leds:dir r_dir_perms;
 allow stylus_app sysfs_leds:lnk_file read;
