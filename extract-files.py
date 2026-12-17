@@ -269,6 +269,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     'vendor/etc/init/hw/init.batterysecret.rc' : blob_fixup()
         .regex_replace('group system system wakelock', 'group system system usb wakelock'),
+    'odm/etc/init/vendor.xiaomi.hardware.keyboardnanoapp_aidl-service.rc': blob_fixup()
+        .regex_replace('chmod 0664 /dev/nanodev0', 'chmod 0660 /dev/nanodev0'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
