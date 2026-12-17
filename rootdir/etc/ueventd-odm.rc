@@ -78,3 +78,5 @@ subsystem mi_display
 
 #launch boost
 /dev/iorap_dev 0660 system system
+
+/dev/nanodev*             0660   system     system
